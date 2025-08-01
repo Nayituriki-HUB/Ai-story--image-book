@@ -1,0 +1,6 @@
+{
+  "name": "AI Story & Picture Generator",
+  "description": "Create and save adorable AI-generated baby pictures with matching short stories. Enter a username to manage your personal gallery.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
